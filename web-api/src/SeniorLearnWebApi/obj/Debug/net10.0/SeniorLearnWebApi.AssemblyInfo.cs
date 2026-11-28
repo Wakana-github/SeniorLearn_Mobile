@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SeniorLearnWebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce1f87aff6730e7e6c582c9ed770b8d7312729f0")]
 [assembly: System.Reflection.AssemblyProductAttribute("SeniorLearnWebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SeniorLearnWebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
