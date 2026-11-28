@@ -12,6 +12,14 @@ This is an app that supports lifelong learning for senior citizens
 
 ### User stories
 
+-- Member --
+- Create a member
+- View a list of members 
+- View member
+- Update a class
+- Delete a class
+
+-- Class --
 - Create a draft class
 - Publish an class
 - Delete a class
@@ -24,7 +32,20 @@ This is an app that supports lifelong learning for senior citizens
 
 #### Iteration 01
 
-__Story:__ View a list of events (indicates if in draft or published)
+__Story:__ View a list of members 
+
+__Engineering Tasks:__
+
+- Mobile App
+  - Display list of members 
+  - Design member list table 
+  - Create dummy data (no API yet)
+  - Create `eventApiService` (abstraction for fetching members)
+- Web API
+  - ✅ Create API endpoint (GET: /api/events)
+  - ✅ Create dummy data (no database yet)
+
+__Story:__ View a list of classes (indicates if in draft or published)
 
 __Engineering Tasks:__
 
@@ -34,5 +55,5 @@ __Engineering Tasks:__
   - Create dummy data (no API yet)
   - Create `eventApiService` (abstraction for fetching classes)
 - Web API
-  - ✅ Create API endpoint (GET: /api/events)
-  - ✅ Create dummy data (no database yet)
+  - Create API endpoint (GET: /api/events)
+  - Create dummy data (no database yet)
