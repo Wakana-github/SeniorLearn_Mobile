@@ -11,26 +11,26 @@ public class MemberRepository
         [
             new Member()
             {
-                RegistrationStatus = "inActive",
+                RegistrationStatus = Member.RegistrationStatuses.Active,
                 UserId ="",
-                FirstName = "Dummy1",
+                FirstName = "Test1",
                 LastName = "Data1",
                 Email = "D@gmail.com",
-                Role = "Standard",
+                Role = Member.Roles.Standard,
                 RegistrationDate = DateTime.Now,
-                RenewalDate = DateTime.Now.AddMonths(3),
+                RenewalDate = DateTime.Now.AddMonths(12),
                 IsProfessionalRoleActive = false
             },
             new Member()
             {
-                RegistrationStatus = "inActive",
+                RegistrationStatus = Member.RegistrationStatuses.Active,
                 UserId ="",
-                FirstName = "Dummy2",
+                FirstName = "Test2",
                 LastName = "Data2",
                 Email = "D@gmail.com",
-                Role = "Standard",
+                Role = Member.Roles.Standard,
                 RegistrationDate = DateTime.Now,
-                RenewalDate = DateTime.Now.AddMonths(3),
+                RenewalDate = DateTime.Now.AddMonths(12),
                 IsProfessionalRoleActive = false
             }
         ];

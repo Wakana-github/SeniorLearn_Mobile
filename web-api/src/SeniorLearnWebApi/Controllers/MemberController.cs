@@ -9,7 +9,7 @@ public class MemberController : ControllerBase
 {
     [HttpGet("api/members")]
 
-    public IActionResult GetClass()
+    public IActionResult GetMember()
     {
         MemberRepository repo = new MemberRepository();
 

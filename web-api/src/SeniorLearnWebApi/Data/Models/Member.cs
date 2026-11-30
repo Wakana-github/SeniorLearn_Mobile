@@ -5,25 +5,31 @@ namespace SeniorLearnWebApi.Data.Models;
 public class Member
 {
 
+   public enum Roles { Standard, Professional, Honorary }
+
+  public enum RegistrationStatuses { Active, InActive }
+
     public Member()
     {
-        RegistrationStatus = "inActive";
+        RegistrationStatus = RegistrationStatuses.InActive;
         FirstName = "UNDEFINED";
         LastName = "UNDEFINED";
         Email = "UNDEFINED";
-        Role = "UNDEFINED";
+        Role = Roles.Standard;
+
     }
 
 
-  public string RegistrationStatus { get; set; } 
 
   public string? UserId { get; set; } = default!;
-  public string FirstName { get; set; } = default!;
-  public string LastName { get; set; } = default!;
-  public string Email { get; set; } = default!;
-  public string Role { get; set; }
+  public string FirstName { get; set; } 
+  public string LastName { get; set; } 
+  public string Email { get; set; } 
+  public Roles Role { get; set; }
+  public RegistrationStatuses RegistrationStatus { get; set; } 
   public DateTime RegistrationDate { get; set; }
   public DateTime RenewalDate { get; set; }
   public bool IsProfessionalRoleActive { get; set; } = false;
+  public List<Class> classes { get; set; } = new();
 
 }
