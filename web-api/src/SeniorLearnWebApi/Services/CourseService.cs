@@ -63,6 +63,63 @@ public class CourseService
             .FirstOrDefaultAsync();
     }
 
+    // Update a Course
+    public async Task<Course?> UpdateCourseAsync(
+        ObjectId courseId,
+        Course updatedCourse)
+    {
+        var existingCourse = await GetCourseByIdAsync(courseId);
+
+        //check if the course exists
+        if (existingCourse == null)
+            return null;
+
+        //check  date
+        if (updatedCourse.StartDate > updatedCourse.EndDate)
+            throw new ArgumentException(
+                "Start date cannot be later than end date.");
+
+        //Check duration
+        if (updatedCourse.DurationInMinutes <= 0)
+            throw new ArgumentException(
+                "Duration must be greater than zero.");
+
+        // Series Courses cannot be recurring
+        if (updatedCourse.CourseType == Course.CourseTypes.Series)
+            updatedCourse.IsRecurring = false;
+
+        // Preserve the original MongoDB ID
+        updatedCourse.Id = existingCourse.Id;
+
+        //update data
+        await _coursesCollection.ReplaceOneAsync(
+            c => c.Id == courseId,
+            updatedCourse);
+
+        return updatedCourse;
+    }
+
+
+    // Delete a Course and its Classes
+    public async Task<bool> DeleteCourseAsync(ObjectId courseId)
+    {
+        var existingCourse = await GetCourseByIdAsync(courseId);
+
+        if (existingCourse == null)
+            return false;
+
+        // Delete Classes belonging to this Course
+        await _classesCollection.DeleteManyAsync(
+            c => c.CourseId == courseId);
+
+        // Delete the Course
+        var result = await _coursesCollection.DeleteOneAsync(
+            c => c.Id == courseId);
+
+        return result.DeletedCount > 0;
+    }
+
+
     // Generate Classes from a Course
     public async Task<List<Class>> GenerateClassesAsync(ObjectId courseId)
     {

@@ -63,6 +63,75 @@ public class CourseController : ControllerBase
         return Ok(course);
     }
 
+    // PUT: api/courses/{id}
+    [HttpPut("{id}")]
+    public async Task<IActionResult> UpdateCourse(
+        string id,
+        [FromBody] Course updatedCourse)
+    {
+        if (!ObjectId.TryParse(id, out var courseId))
+        {
+            return BadRequest(new
+            {
+                message = "The Course ID is invalid."
+            });
+        }
+
+        try
+        {
+            var course = await _courseService.UpdateCourseAsync(
+                courseId,
+                updatedCourse);
+
+            if (course == null)
+            {
+                return NotFound(new
+                {
+                    message = "The selected Course not found."
+                });
+            }
+
+            return Ok(course);
+        }
+        catch (ArgumentException)
+        {
+            return BadRequest(new
+            {
+                message = "The Course information is invalid."
+            });
+        }
+    }
+
+// DELETE: api/courses/{id}
+    [HttpDelete("{id}")]
+    public async Task<IActionResult> DeleteCourse(string id)
+    {
+        if (!ObjectId.TryParse(id, out var courseId))
+        {
+            return BadRequest(new
+            {
+                message = "The Course ID is invalid."
+            });
+        }
+        //Delete the course
+        var deleted = await _courseService.DeleteCourseAsync(courseId);
+
+        if (!deleted)
+        {
+            return NotFound(new
+            {
+                message = "The selected Course not found."
+            });
+        }
+
+        //Delete success
+        return Ok(new
+        {
+            message = "The Course and its Classes have been deleted successfully."
+        });
+    }
+
+    //Generate classes from the course information
     // POST: api/courses/{id}/generateClasses
     [HttpPost("{id}/generateClasses")]
     public async Task<IActionResult> GenerateClasses(string id)
