@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\10532\\Desktop\\TAFENSW\\DiplomaIT\\MobileAppDev\\Assessments\\senior-learn-app\\web-api\\src\\SeniorLearnWebApi\\SeniorLearnWebApi.csproj": {}
+    "C:\\Users\\10532\\Desktop\\TAFENSW\\DiplomaIT\\MobileAppDev\\Assessments\\senior-learn-app1\\web-api\\src\\SeniorLearnWebApi\\SeniorLearnWebApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\10532\\Desktop\\TAFENSW\\DiplomaIT\\MobileAppDev\\Assessments\\senior-learn-app\\web-api\\src\\SeniorLearnWebApi\\SeniorLearnWebApi.csproj": {
+    "C:\\Users\\10532\\Desktop\\TAFENSW\\DiplomaIT\\MobileAppDev\\Assessments\\senior-learn-app1\\web-api\\src\\SeniorLearnWebApi\\SeniorLearnWebApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\10532\\Desktop\\TAFENSW\\DiplomaIT\\MobileAppDev\\Assessments\\senior-learn-app\\web-api\\src\\SeniorLearnWebApi\\SeniorLearnWebApi.csproj",
+        "projectUniqueName": "C:\\Users\\10532\\Desktop\\TAFENSW\\DiplomaIT\\MobileAppDev\\Assessments\\senior-learn-app1\\web-api\\src\\SeniorLearnWebApi\\SeniorLearnWebApi.csproj",
         "projectName": "SeniorLearnWebApi",
-        "projectPath": "C:\\Users\\10532\\Desktop\\TAFENSW\\DiplomaIT\\MobileAppDev\\Assessments\\senior-learn-app\\web-api\\src\\SeniorLearnWebApi\\SeniorLearnWebApi.csproj",
+        "projectPath": "C:\\Users\\10532\\Desktop\\TAFENSW\\DiplomaIT\\MobileAppDev\\Assessments\\senior-learn-app1\\web-api\\src\\SeniorLearnWebApi\\SeniorLearnWebApi.csproj",
         "packagesPath": "C:\\Users\\10532\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\10532\\Desktop\\TAFENSW\\DiplomaIT\\MobileAppDev\\Assessments\\senior-learn-app\\web-api\\src\\SeniorLearnWebApi\\obj\\",
+        "outputPath": "C:\\Users\\10532\\Desktop\\TAFENSW\\DiplomaIT\\MobileAppDev\\Assessments\\senior-learn-app1\\web-api\\src\\SeniorLearnWebApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -84,6 +84,10 @@
             "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
               "target": "Package",
               "version": "[10.0.3, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.14.1, )"
             }
           },
           "imports": [

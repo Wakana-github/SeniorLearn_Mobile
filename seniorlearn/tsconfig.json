@@ -1,0 +1,20 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@/assets/*": [
+        "./assets/*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+, "src/app/screen/Classes/ClassList.jsx", "src/app/screen/Courses/CourseList.jsx", "src/app/screen/Classes/CreateClass.jsx", "src/app/screen/Courses/CreateCourse.jsx"  ]
+}
