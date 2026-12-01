@@ -9,7 +9,7 @@ public class Course
     public enum Modes { Online, OnPremises }
     public enum CourseTypes  { Single, Series }
 
-   public enum Frequencies { Daily, Weekly, Monthly }
+   public enum Frequencies { Daily, Weekly, BiWeekly, Monthly }
 
 
     public Course()
