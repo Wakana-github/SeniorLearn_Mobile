@@ -1,3 +1,4 @@
+using MongoDB.Bson;
 using System;
 
 namespace SeniorLearnWebApi.Data.Models;
@@ -20,7 +21,7 @@ public class Member
     }
 
 
-
+ public ObjectId Id { get; set; }
   public string? UserId { get; set; } = default!;
   public string FirstName { get; set; } 
   public string LastName { get; set; } 

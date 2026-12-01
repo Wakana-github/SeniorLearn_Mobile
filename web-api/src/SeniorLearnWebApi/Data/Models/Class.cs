@@ -1,5 +1,6 @@
 
 using System;
+using MongoDB.Bson;
 
 namespace SeniorLearnWebApi.Data.Models;
 
@@ -14,12 +15,13 @@ public enum LessonStatuses { Draft, Scheduled, Closed, Completed, Cancelled }
         Status = LessonStatuses.Draft;
     }
 
-
+ public ObjectId Id { get; set; }
+ public ObjectId CourseId { get; set; }
 public LessonStatuses Status { get; set; } 
 public string Title { get; set; } = default!;
 public string Description { get; set; } = default!;
-public int DeliveryPatternId { get; set; }
-public DateOnly Date { get; set; } = default!;  
+
+public DateOnly Date { get; set; } 
 public TimeOnly StartTime { get; set; }
 public int DurationInMinutes { get; set; }
 public int? Sequence { get; set; }  

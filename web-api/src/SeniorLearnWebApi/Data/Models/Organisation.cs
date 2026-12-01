@@ -1,13 +1,15 @@
+using MongoDB.Bson;
 using System;
 
 namespace SeniorLearnWebApi.Data.Models;
 
-public class Organization
+public class Organisation
 {
-     public Organization()
+     public Organisation()
     {
         Name = "SeniorLearn";
 
     }
-    public string Name { get; set; }
+    public ObjectId Id { get; set; }
+        public string Name { get; set; }
 }

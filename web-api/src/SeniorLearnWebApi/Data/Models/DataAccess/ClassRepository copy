@@ -1,0 +1,49 @@
+using System.Collections.Generic;
+using System.Linq;
+using MongoDB.Driver;
+using SeniorLearnWebApi.Data.Models;
+
+namespace SeniorLearnWebApi.Data.DataAccess
+{
+    public class ClassRepository
+    {
+    //     IMongoClient _client;
+
+    //     public ClassRepository(IMongoClient mongoClient)
+    //     {
+    //         _client = mongoClient;
+    //     }
+
+    //     public IEnumerable<ClassEntity> GetAll()
+    //     {
+    //         var testDb = _client.GetDatabase("test_db");
+
+    //         return testDb.GetCollection<ClassEntity>("Classes")
+    //             .Find(FilterDefinition<ClassEntity>.Empty)
+    //             .ToList();
+    //     }
+
+    //     public ClassEntity? GetById(int id)
+    //     {
+    //         return null;
+    //     }
+
+    //     public void Save(ClassEntity class)
+    //     {
+    //         var testDb = _client.GetDatabase("test_db");
+
+    //         testDb.GetCollection<ClassEntity>("classes")
+    //             .InsertOne(movie);
+    //     }
+
+    //     public void Update(ClassEntity Class)
+    //     {
+    //         // NO-OP
+    //     }
+
+    //     public void Delete(int id)
+    //     {
+    //         // NO-OP
+    //     }
+    }
+}

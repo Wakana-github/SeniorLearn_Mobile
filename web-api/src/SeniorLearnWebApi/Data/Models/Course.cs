@@ -1,4 +1,4 @@
-
+using MongoDB.Bson;
 using System;
 
 namespace SeniorLearnWebApi.Data.Models;
@@ -20,12 +20,11 @@ public class Course
         Capacity = 10;
     }
 
-
+  public ObjectId Id { get; set; }
   public Modes Mode { get; set; }
   public CourseTypes CourseType { get; set; } = default!;
 
   public Frequencies Frequency { get; set; } 
-  public int Id { get; set; }
   public string Title { get; set; } = default!;
   public string Description { get; set; } = default!;
   public bool IsRecurring { get; set; } = false;
